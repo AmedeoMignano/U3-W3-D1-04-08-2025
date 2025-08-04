@@ -7,7 +7,7 @@
 
 const nome: string = "Amedeo"
 const age: number = 30
-const studyingTs : boolean = true
+const studyingTs: boolean = true
 
 
 // 3) Tipizza il parametro della seguente funzione:
@@ -94,6 +94,7 @@ const studente2: Studente = {
 const arrayOfStudents: Studente[] = []
 arrayOfStudents.push(studente1)
 arrayOfStudents.push(studente2)
+
 
 // 16) Crea un'interfaccia base "Veicolo" e estendila per creare "Auto".
 
